@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "424533920478",
+    "firebase_url": "https://weather-monitoring-sys-default-rtdb.firebaseio.com",
+    "project_id": "weather-monitoring-sys",
+    "storage_bucket": "weather-monitoring-sys.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424533920478:android:512d40742ab1da623bd04f",
+        "android_client_info": {
+          "package_name": "com.app.weather"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCufL5ecKcnOM80krh2UtoHXJo68CvOhEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424533920478:android:a1c613cf9300b3e93bd04f",
+        "android_client_info": {
+          "package_name": "com.example.weather_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCufL5ecKcnOM80krh2UtoHXJo68CvOhEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
